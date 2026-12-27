@@ -1,0 +1,6 @@
+description = 'Jogo em libGDX: renderização, entrada e interface.'
+
+dependencies {
+    api project(':engine')
+    api "com.badlogicgames.gdx:gdx:$gdxVersion"
+}

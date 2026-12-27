@@ -1,0 +1,15 @@
+subprojects {
+    apply plugin: 'java-library'
+
+    group = 'com.proceduralmap'
+    version = '1.0.0'
+
+    repositories {
+        mavenCentral()
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = javaRelease as int
+    }
+}

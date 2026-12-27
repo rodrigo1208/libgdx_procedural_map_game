@@ -1,0 +1,3 @@
+rootProject.name = 'libgdx_procedural_map_game'
+
+include 'engine', 'core', 'lwjgl3'
